@@ -7,8 +7,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="/fonts/fonts.css">
 <style>
 /* Layout: one full-screen pixel canvas, touch controls float over it on phones. Single dark look on purpose (it's a game). */
 :root{
@@ -13666,4 +13665,8 @@ Object.assign(window.GAME, { e10: { free10, e10Init, openStats10, overall10, mis
 Object.assign(window.GAME, { e9: { openCredits9, closeCredits9, credLines9, VER9 } });
 Object.assign(window.GAME, { e8: { G, OBJ8, ZONES8, route8, tickE8, setAlly8, arcSet8, arcStart8, crossRift8, startChase8, checkConsoles8, mapTabs8, park8, setConveyor8, applyWorld8, onMap8, SIDE6M, sqStart, sqSet, sqDone } });
 Object.assign(window.GAME, { e7: { SET7: () => SET7, AU7, ui7Open, ui7Close, openMap7, explored7, reveal7, questList7, fxQ7, AUTOQ7, saveSettings7, loadSettings7, ENV7, mapPOIs7, MAP7, HUD7, setChanged7, applySettings7, e7Init, runTick7, keyName7, K7, pickTrack7, TRK7 }, hurtChar, faint, abilityUsed, tryInteract, updateFx });
+</script>
+<script>
+// Offline: sw.js keeps a copy of the game on the device.
+if ('serviceWorker' in navigator) navigator.serviceWorker.register('/sw.js').catch(() => {});
 </script>
